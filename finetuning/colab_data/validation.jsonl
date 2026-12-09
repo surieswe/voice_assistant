@@ -1,0 +1,5 @@
+{"instruction": "How does retrieval help a language model?", "response": "Retrieval provides relevant external information as context so the language model can generate a grounded response."}
+{"instruction": "Why combine vector search with keyword search?", "response": "Vector search finds semantically similar content, while keyword search finds exact terms. Combining them can improve retrieval coverage."}
+{"instruction": "Explain the purpose of a LoRA adapter.", "response": "A LoRA adapter contains small trained low-rank parameters that adapt a pretrained model without updating all its weights."}
+{"instruction": "What is the purpose of a relevance evaluator?", "response": "It checks whether retrieved information is useful for answering the current question."}
+{"instruction": "Why should a RAG answer include sources?", "response": "Sources let users verify the evidence behind the answer and locate the supporting document sections."}

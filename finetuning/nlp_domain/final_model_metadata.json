@@ -1,0 +1,22 @@
+﻿{
+  "experiment": "NLP Domain-Specific QLoRA",
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "method": "QLoRA",
+  "domain": "Natural Language Processing",
+  "train_records": 1020,
+  "validation_records": 125,
+  "test_records": 130,
+  "epochs": 1,
+  "learning_rate": 0.0002,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "max_length": 512,
+  "best_validation_loss": 1.090337,
+  "base_keyword_f1": 0.3256,
+  "qlora_keyword_f1": 0.5219,
+  "average_f1_improvement": 0.1964,
+  "qlora_better_cases": 102,
+  "base_better_cases": 28,
+  "template_artifact_rate": 0.0,
+  "final_adapter": "models/clean_nlp_qlora_adapter_inference"
+}

@@ -1,0 +1,5 @@
+{"instruction": "Expand the acronym LoRA.", "response": "LoRA means Low-Rank Adaptation."}
+{"instruction": "What does a RAG pipeline do before generating an answer?", "response": "It retrieves relevant external information and supplies that information as context for answer generation."}
+{"instruction": "What is the difference between semantic and lexical search?", "response": "Semantic search focuses on meaning and similarity, while lexical search focuses on matching words and terms."}
+{"instruction": "What should happen if a document collection has no answer?", "response": "The assistant should say that the available documents do not contain sufficient information instead of guessing."}
+{"instruction": "What does PEFT mean?", "response": "PEFT means Parameter-Efficient Fine-Tuning."}

@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+data/documents/*
+data/processed/*
+data/chunks/*
+data/evaluation/results/*
+
+!data/documents/.gitkeep
+!data/processed/.gitkeep
+!data/chunks/.gitkeep
+!data/evaluation/results/.gitkeep
+
+# Models
+models/embeddings/*
+models/reranker/*
+models/whisper/*
+models/finetuned/*
+
+!models/embeddings/.gitkeep
+!models/reranker/.gitkeep
+!models/whisper/.gitkeep
+!models/finetuned/.gitkeep
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+# Large model and adapter files
+models/*.zip
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+models/*.gguf
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Old fine-tuning backup
+finetuning_backup/
+
+# Fine-tuning generated models and archives
+finetuning/*/models/
+finetuning/**/models/
+finetuning/*.zip
+finetuning/**/*.zip
+
+
+# Runtime-generated audio
+data/audio/*
+
+# User-uploaded documents
+data/uploads/*
+
+# Local runtime database and temporary files
+data/*.db
+data/*.txt
+
+# Generated evaluation reports
+evaluation/reports/*
+
+# Generated model artifacts and metadata
+models/*
+!models/embeddings/
+!models/embeddings/.gitkeep
+!models/reranker/
+!models/reranker/.gitkeep
+!models/whisper/
+!models/whisper/.gitkeep
+!models/finetuned/
+!models/finetuned/.gitkeep
